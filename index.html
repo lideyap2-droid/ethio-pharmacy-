@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block content %}
+<h1>Welcome to {{ brand }}</h1>
+<p>Ethio Pharmacy is a progressive web app that connects patients and pharmacies. Add to your home screen to install.</p>
+<div style="display:flex;gap:10px">
+  <a href="/patient/register" style="padding:10px;background:#eaf7ee;border-radius:6px;text-decoration:none;color:#2e7d32">Patient</a>
+  <a href="/pharmacy/register" style="padding:10px;background:#eaf7ee;border-radius:6px;text-decoration:none;color:#2e7d32">Pharmacy</a>
+  <a href="/admin/login" style="padding:10px;background:#eaf7ee;border-radius:6px;text-decoration:none;color:#2e7d32">Admin</a>
+</div>
+{% endblock %}

@@ -1,0 +1,6 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f1f8f1}
+header{background:#2e7d32;color:white;padding:12px}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:0 auto}
+.nav a{color:white;text-decoration:none;margin-left:10px}
+.container{max-width:1000px;margin:20px auto;background:white;padding:20px;border-radius:6px}
+.install-btn{background:#2e7d32;color:white;padding:10px;border-radius:6px;border:none;cursor:pointer}
